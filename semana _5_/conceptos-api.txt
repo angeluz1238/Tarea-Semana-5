@@ -1,0 +1,14 @@
+app.post('/reporte', (req, res) => {
+  const mensaje = req.body.mensaje;
+  res.json({
+    estado: "Reporte recibido",
+    mensaje: mensaje
+  });
+});
+Explica en el archivo conceptos-api.txt:
+
+Qué hace esta ruta : Esta ruta usa el método POST para recibir un mensaje enviado por una persona. 
+El servidor recibe el mensaje y responde diciendo que el reporte fue recibido.
+
+Para qué podría servir en una aplicación comunitaria: en una aplicación comunitaria podría servir para enviar avisos, 
+reportes o mensajes importantes de la comunidad.”

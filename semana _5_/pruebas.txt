@@ -1,0 +1,5 @@
+Describe brevemente en un archivo llamado pruebas.txt qué ocurre en cada una de esas rutas
+
+http://localhost:3000/  : Esta ruta muestra el mensaje “Servidor activo” y sirve para saber que el servidor está funcionando.
+http://localhost:3000/saludo : Esta ruta muestra el mensaje “Hola comunidad” cuando se abre en el navegador.
+http://localhost:3000/mensaje/juan : Esta ruta toma el nombre que se escribe al final (juan) y muestra un saludo personalizado diciendo “Hola juan”.

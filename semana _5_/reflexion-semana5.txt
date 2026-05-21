@@ -1,0 +1,12 @@
+Escribe un texto de 8 a 10 líneas respondiendo la siguiente pregunta:
+
+¿Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada?
+
+Las APIs pueden ayudar a las comunidades a compartir información de manera más organizada porque permiten enviar y recibir datos entre diferentes sistemas o aplicaciones.
+Por ejemplo, una persona podría enviar un reporte desde una página web y el servidor lo guardaría automáticamente para que otras personas lo puedan consultar.
+También pueden servir para compartir alertas, avisos o mensajes importantes de forma rápida y clara.
+ Gracias a las APIs, la información puede mantenerse ordenada y ser más fácil de revisar. 
+ Esto ayuda a mejorar la comunicación, el seguimiento de reportes y la organización dentro de la comunidad.
+ Además, permiten que varias personas accedan a la misma información al mismo tiempo.
+ De esta manera, la información no se pierde y es menos confusa. También facilitan encontrar los datos más rápido cuando se necesitan.
+  Esto puede ayudar a que la comunidad tenga una mejor organización y comunicación.
